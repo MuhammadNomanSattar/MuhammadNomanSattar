@@ -1,6 +1,6 @@
 # Muhammad Noman Sattar
 
-I study how fluids and heat move, using numerical methods and neural networks. I am an MS student in Mechanical Engineering at the Federal University of Ouro Preto (UFOP), Brazil, with a background in mathematics.
+I study how fluids and heat move, using numerical methods and neural networks. I am a Master of Science student in Mechanical Engineering at the Federal University of Ouro Preto (UFOP), Brazil, with a background in mathematics.
 
 - **Research:** computational fluid dynamics, heat transfer, physics-informed neural networks
 - **Tools:** Python, PyTorch, OpenFOAM, SciPy, MATLAB
